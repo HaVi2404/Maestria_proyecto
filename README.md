@@ -42,9 +42,9 @@ Dependencias principales: `pandas`, `numpy`, `pyreadstat`, `scikit-learn`, `olla
 .
 ├── data/
 │   ├── raw/              # Datos originales: microdatos de la ENAHO tal como se descargan
-│   ├── interim/          # OPCIONAL (p. ej. preguntas_evaluacion.csv)
+│   ├── interim/         
 │   └── processed/        # Datos listos para el modelo
-├── notebooks/            # Exploración de datos y prototipos
+├── notebooks/            
 │   ├── EDA.ipynb
 │   ├── Feature_enginnering.ipynb
 │   ├── Baseline_notebook.ipynb
