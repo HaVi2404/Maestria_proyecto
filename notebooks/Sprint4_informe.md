@@ -142,6 +142,5 @@ Los slices pendientes tienen n = 4: son hipótesis, no conclusiones.
 ## 10. Evidencia y reproducibilidad
 
 - Notebook: `Sprint4_analisis_errores_slicing.ipynb` (primera versión ejecutada, con el Sprint 3 incluido).
-- Resultados por pregunta: `sprint4_resultados.csv`.
-- Log de consultas: `sprint2_consultas.jsonl`.
+
 - Comparación bajo el mismo benchmark, las mismas métricas y el mismo protocolo; TEST se evaluó una sola vez.
